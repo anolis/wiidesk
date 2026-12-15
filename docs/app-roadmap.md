@@ -11,7 +11,7 @@ Validate the launcher, maximized app layout, focus navigation, and Home/app
 switching before changing the production desktop. The visual direction is
 selected; the mockups are not implemented UI.
 
-Physical audio now works: the user confirmed clean output at 10% test volume,
+Physical audio now works through the HDMI adapter: the user confirmed clean output at 10% test volume,
 correct left/right channels, and clean pause/resume. Five muted playback runs
 under combined CPU/storage load also passed without reported underruns; see
 [audio verification and limits](audio-player.md). Cold-boot module autoload

@@ -58,6 +58,14 @@ and [libmpg123 decoding](https://www.mpg123.de/api/group__mpg123__input.shtml).
 
 ## Verification and remaining hardware work
 
+Current audible status: the user confirmed clean playback through the Wii's
+HDMI adapter, correct left/right channel routing, clean pause/resume, and a
+clean final three-second tone. Audible tests were requested at 10% volume;
+the HDMI output path was explicitly confirmed on December 15, 2026. The
+missing-driver and unverified-audio statements below describe earlier
+milestones, not the current physical-output status. Cold-boot autoload and
+the refreshed OS image remain pending as noted in the final follow-up.
+
 `make CROSS_COMPILE= BUILD_DIR=build/host audio-tests` exercises WAV/MP3
 decoding/seeking, signed sample conversion, malformed/truncated input, FIFO/
 symlink/size rejection, bounded playlists, pause/resume and volume, real ALSA
